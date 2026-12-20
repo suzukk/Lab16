@@ -24,3 +24,4 @@ mvn test-compile org.pitest:pitest-maven:mutationCoverage   # тайлан: targ
 test
 test2
 test3
+test5
